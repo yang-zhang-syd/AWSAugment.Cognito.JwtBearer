@@ -1,3 +1,5 @@
+
+
 # AWSAugment.Cognito.JwtBearer
 
 DotNet Core Jwt Bearer extension for AWS Cognito
@@ -48,7 +50,7 @@ public void ConfigureServices(IServiceCollection services)
 }
 ```
 
-In the asp.net controllers, you could then use the `Authorize` decrator to authorize the requests. In the following example, `Admin` is an user group in AWS Cognito.
+In the asp.net controllers, you could then use the `Authorize` decorator to authorize the requests. In the following example, `Admin` is an user group in AWS Cognito.
 
 ```C#
 [Route("api/[controller]")]
